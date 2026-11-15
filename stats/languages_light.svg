@@ -50,9 +50,9 @@
           <text class="text small">TypeScript</text>
           <g transform="translate(0,10)">
             <rect fill="#ddd" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#3178c6" height="8" rx="5" ry="5" width="133.64803297414176" x="0.0" y="0"/>
+            <rect fill="#3178c6" height="8" rx="5" ry="5" width="135.03561961583324" x="0.0" y="0"/>
           </g>
-          <text class="text small" x="220" y="18">68.5% </text>
+          <text class="text small" x="220" y="18">69.2% </text>
         </g>
        
         <g class="fade-in" style="animation-delay: 750ms" transform="translate(25,95)">
@@ -60,9 +60,9 @@
           <text class="text small">JavaScript</text>
           <g transform="translate(0,10)">
             <rect fill="#ddd" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#f1e05a" height="8" rx="5" ry="5" width="31.57384637019255" x="0.0" y="0"/>
+            <rect fill="#f1e05a" height="8" rx="5" ry="5" width="30.89513033101362" x="0.0" y="0"/>
           </g>
-          <text class="text small" x="220" y="18">16.2% </text>
+          <text class="text small" x="220" y="18">15.8% </text>
         </g>
        
         <g class="fade-in" style="animation-delay: 1050ms" transform="translate(25,130)">
@@ -70,9 +70,9 @@
           <text class="text small">Ruby</text>
           <g transform="translate(0,10)">
             <rect fill="#ddd" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#701516" height="8" rx="5" ry="5" width="21.332547746616726" x="0.0" y="0"/>
+            <rect fill="#701516" height="8" rx="5" ry="5" width="20.811158321956185" x="0.0" y="0"/>
           </g>
-          <text class="text small" x="220" y="18">10.9% </text>
+          <text class="text small" x="220" y="18">10.7% </text>
         </g>
        
         <g class="fade-in" style="animation-delay: 1350ms" transform="translate(25,165)">
@@ -80,9 +80,9 @@
           <text class="text small">Haml</text>
           <g transform="translate(0,10)">
             <rect fill="#ddd" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#ece2a9" height="8" rx="5" ry="5" width="4.600860426953802" x="0.0" y="0"/>
+            <rect fill="#ece2a9" height="8" rx="5" ry="5" width="4.488429457664962" x="0.0" y="0"/>
           </g>
-          <text class="text small" x="220" y="18">2.4% </text>
+          <text class="text small" x="220" y="18">2.3% </text>
         </g>
        
         <g class="fade-in" style="animation-delay: 1650ms" transform="translate(25,200)">
@@ -90,9 +90,9 @@
           <text class="text small">HTML</text>
           <g transform="translate(0,10)">
             <rect fill="#ddd" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#e34c26" height="8" rx="5" ry="5" width="3.844712482095168" x="0.0" y="0"/>
+            <rect fill="#e34c26" height="8" rx="5" ry="5" width="3.7696622735319854" x="0.0" y="0"/>
           </g>
-          <text class="text small" x="220" y="18">2.0% </text>
+          <text class="text small" x="220" y="18">1.9% </text>
         </g>
       
 
