@@ -1,4 +1,4 @@
-I've been building software since 2008 — started as a freelancer with Java, PHP
+I've been building software since 2008. I started as a freelancer with Java, PHP
 and JavaScript, spent years in Ruby on Rails, then moved on to React. Along the
 way: Go, Kubernetes, and OpenStack APIs down to the last request. At SAP
 since 2015.
@@ -7,35 +7,37 @@ Over the last few years my focus has shifted toward the UI. That's where
 architecture becomes visible, and where I like working.
 
 When generative AI arrived I got hooked, and I've been moving with it ever
-since — from generative to agentic. Most of my current experiments are about
-MCP-native UIs: one capability layer, two clients — a person and an agent.
+since, from generative to agentic. Most of my current experiments are about
+MCP-native UIs, where one capability layer serves two clients: a person and an
+agent.
 
 ## Shipped
 
-- **[json-viewer](https://github.com/andypf/json-viewer)** — JSON rendering as
-  a Web Component (Shadow DOM, 46 themes, search, React-ready). 113 stars,
-  12 kB gzipped. [Demo](https://pfau-software.de/json-viewer/demo/) ·
+- **[json-viewer](https://github.com/andypf/json-viewer)**: JSON rendering as a
+  Web Component (Shadow DOM, 46 themes, search, React-ready). 113 stars, 12 kB
+  gzipped. [Demo](https://pfau-software.de/json-viewer/demo/) ·
   [npm](https://www.npmjs.com/package/@andypf/json-viewer)
-- **[Ferienzeit](https://www.ferienzeit.online/)** — school-holiday and
-  vacation planner for Germany. SvelteKit, fully static, installable PWA.
+- **[Ferienzeit](https://www.ferienzeit.online/)**: school-holiday and vacation
+  planner for Germany. SvelteKit, fully static, installable PWA.
 
 ## In progress
 
 Most of what I build right now is private. A good part of it exists to get
 better at agentic AI, and a few ideas keep coming back:
 
-- **MCP-native architecture** — capabilities defined as tools first, so a UI and
+- **MCP-native architecture**: capabilities defined as tools first, so a UI and
   an agent can drive the same layer instead of two.
-- **Generative UI** — interfaces composed at runtime instead of assembled from
+- **Generative UI**: interfaces composed at runtime instead of assembled from
   fixed screens.
-- **Agent orchestration** — routing work across agents instead of piling it
-  into one prompt.
+- **Agent orchestration**: routing work across agents instead of piling it into
+  one prompt.
 
 <sub>Sources are private. Happy to talk about the architecture.</sub>
 
 ## Toolbox
 
 React & TypeScript · Ruby on Rails · Go · Kubernetes · OpenStack · Java
+
 Currently: LLM APIs, agent frameworks, MCP, vector databases
 
 ## Contact
