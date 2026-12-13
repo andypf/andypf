@@ -1,5 +1,3 @@
-# Andreas Pfau
-
 I've been building software since 2008 — started as a freelancer with Java, PHP
 and JavaScript, spent years in Ruby on Rails, then moved on to React. Along the
 way: Go, Kubernetes, and OpenStack APIs down to the last request. At SAP
