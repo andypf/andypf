@@ -19,8 +19,7 @@ agent.
   [npm](https://www.npmjs.com/package/@andypf/json-viewer)
 - **[Ferienzeit](https://www.ferienzeit.online/)**: school-holiday and vacation
   planner for Germany. SvelteKit, fully static, installable PWA.
-- **[juno](https://github.com/sapcc/juno)**: microfrontend framework, design
-  system and component library.
+
 
 ## In progress
 
