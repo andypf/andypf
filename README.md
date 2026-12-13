@@ -23,12 +23,15 @@ MCP-native UIs: one capability layer, two clients — a person and an agent.
 
 ## In progress
 
-Most of what I build right now is private:
+Most of what I build right now is private. A good part of it exists to get
+better at agentic AI, and a few ideas keep coming back:
 
-- a desktop app for trying a hairstyle, hair colour or glasses on your own
-  portrait — Tauri, Rust, React;
-- a growing pile of MCP experiments, mostly about what an interface looks
-  like when the capabilities come from tools instead of screens.
+- **MCP-native architecture** — capabilities defined as tools first, so a UI and
+  an agent can drive the same layer instead of two.
+- **Generative UI** — interfaces composed at runtime instead of assembled from
+  fixed screens.
+- **Agent orchestration** — routing work across agents instead of piling it
+  into one prompt.
 
 <sub>Sources are private. Happy to talk about the architecture.</sub>
 
