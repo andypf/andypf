@@ -50,9 +50,9 @@
           <text class="text small">cobaltcore-dev/aurora-dashboard</text>
           <g transform="translate(0,10)">
             <rect fill="#333" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#fff" height="8" rx="5" ry="5" width="82.3876136380504"/>
+            <rect fill="#fff" height="8" rx="5" ry="5" width="87.2103724395684"/>
           </g>
-          <text class="text small" x="220" y="18">42.3%</text>
+          <text class="text small" x="220" y="18">44.7%</text>
         </g>
        
         <g class="fade-in" style="animation-delay: 750ms" transform="translate(25,95)">
@@ -60,9 +60,9 @@
           <text class="text small">SAP-cloud-infrastructure/elektra</text>
           <g transform="translate(0,10)">
             <rect fill="#333" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#fff" height="8" rx="5" ry="5" width="71.71531768119587"/>
+            <rect fill="#fff" height="8" rx="5" ry="5" width="68.32742585971312"/>
           </g>
-          <text class="text small" x="220" y="18">36.8%</text>
+          <text class="text small" x="220" y="18">35.0%</text>
         </g>
        
         <g class="fade-in" style="animation-delay: 1050ms" transform="translate(25,130)">
@@ -70,9 +70,9 @@
           <text class="text small">cloudoperators/juno</text>
           <g transform="translate(0,10)">
             <rect fill="#333" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#fff" height="8" rx="5" ry="5" width="35.21737767184615"/>
+            <rect fill="#fff" height="8" rx="5" ry="5" width="33.82252359831293"/>
           </g>
-          <text class="text small" x="220" y="18">18.1%</text>
+          <text class="text small" x="220" y="18">17.3%</text>
         </g>
        
         <g class="fade-in" style="animation-delay: 1350ms" transform="translate(25,165)">
@@ -80,7 +80,7 @@
           <text class="text small">andypf/json-viewer</text>
           <g transform="translate(0,10)">
             <rect fill="#333" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#fff" height="8" rx="5" ry="5" width="5.112915473420926"/>
+            <rect fill="#fff" height="8" rx="5" ry="5" width="5.099302748146622"/>
           </g>
           <text class="text small" x="220" y="18">2.6%</text>
         </g>
@@ -90,7 +90,7 @@
           <text class="text small">andypf/react-data-grid</text>
           <g transform="translate(0,10)">
             <rect fill="#333" height="8" rx="5" ry="5" width="195" x="0" y="0"/>
-            <rect fill="#fff" height="8" rx="5" ry="5" width="0.5667755354866599"/>
+            <rect fill="#fff" height="8" rx="5" ry="5" width="0.5403753542589279"/>
           </g>
           <text class="text small" x="220" y="18">0.3%</text>
         </g>
